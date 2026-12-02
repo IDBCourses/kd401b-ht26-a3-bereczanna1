@@ -29,3 +29,26 @@ root {
   --darkNeutrals-800: #baa1a9;
   --darkNeutrals-900: #cbb9bf;
 }
+body {
+  background-color: var(--darktNeutrals-100);
+}
+
+h1 {
+  color: var(--darktAccent-100);
+}
+
+h2 {
+  color: var(--darkPrimary-100);
+}
+
+h3 {
+  color: var(--darkPrimary-100);
+}
+
+h4 {
+  color: var(--darkPrimary-100);
+}
+
+p {
+  color: var(--darkPrimary-100);
+}
