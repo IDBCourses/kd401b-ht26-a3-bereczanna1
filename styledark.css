@@ -1,0 +1,31 @@
+root {
+  --darkPrimary-100: #320b18;
+  --darkPrimary-200: #531328;
+  --darkPrimary-300: #741b39;
+  --darkPrimary-400: #952249;
+  --darkPrimary-500: #b62a59;
+  --darkPrimary-600: #d1386b;
+  --darkPrimary-700: #d95984;
+  --darkPrimary-800: #e07a9c;
+  --darkPrimary-900: #f0b7c8;
+
+  --darkAccent-100: #310b10;
+  --darkAccent-200: #53131b;
+  --darkAccent-300: #741b26;
+  --darkAccent-400: #952331;
+  --darkAccent-500: #b62b3c;
+  --darkAccent-600: #d0394c;
+  --darkAccent-700: #d85a6a;
+  --darkAccent-800: #e07b88;
+  --darkAccent-900: #e89ca6;
+
+  --darkNeutrals-100: #251b1e;
+  --darkNeutrals-200: #3b2b30;
+  --darkNeutrals-300: #523d44;
+  --darkNeutrals-400: #6a4e57;
+  --darkNeutrals-500: #815f6b;
+  --darkNeutrals-600: #97727e;
+  --darkNeutrals-700: #a88a94;
+  --darkNeutrals-800: #baa1a9;
+  --darkNeutrals-900: #cbb9bf;
+}
