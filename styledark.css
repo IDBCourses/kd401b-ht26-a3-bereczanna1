@@ -1,4 +1,4 @@
-root {
+:root {
   --darkPrimary-100: #320b18;
   --darkPrimary-200: #531328;
   --darkPrimary-300: #741b39;
@@ -30,25 +30,25 @@ root {
   --darkNeutrals-900: #cbb9bf;
 }
 body {
-  background-color: var(--darktNeutrals-100);
+  background-color: var(--darkNeutrals-100);
 }
 
 h1 {
-  color: var(--darktAccent-100);
+  color: var(--darkAccent-900);
 }
 
 h2 {
-  color: var(--darkPrimary-100);
+  color: var(--darkPrimary-900);
 }
 
 h3 {
-  color: var(--darkPrimary-100);
+  color: var(--darkPrimary-900);
 }
 
 h4 {
-  color: var(--darkPrimary-100);
+  color: var(--darkPrimary-900);
 }
 
 p {
-  color: var(--darkPrimary-100);
+  color: var(--darkPrimary-900);
 }
